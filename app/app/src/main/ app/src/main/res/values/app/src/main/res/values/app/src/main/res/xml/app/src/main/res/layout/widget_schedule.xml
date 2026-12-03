@@ -1,0 +1,12 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+ android:orientation="vertical" android:padding="14dp" android:background="#A85B0C"
+ android:layout_width="match_parent" android:layout_height="match_parent">
+ <TextView android:id="@+id/w_title" android:text="◈ 8К2 · РАСПИСАНИЕ" android:textColor="#FFF8E9" android:textStyle="bold" android:textSize="16sp" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+ <TextView android:id="@+id/w_date" android:text="Сегодня" android:textColor="#F2D6AD" android:textSize="12sp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingBottom="10dp"/>
+ <TextView android:text="СЛЕДУЮЩИЙ УРОК" android:textColor="#F6D8A9" android:textSize="10sp" android:textStyle="bold" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+ <TextView android:id="@+id/w_next" android:text="Добавь расписание в приложении" android:textColor="#FFFFFF" android:textStyle="bold" android:textSize="22sp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingTop="8dp"/>
+ <TextView android:id="@+id/w_meta" android:text="Время · кабинет" android:textColor="#FFE1B5" android:textSize="13sp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingBottom="12dp"/>
+ <TextView android:text="ДАЛЬШЕ" android:textColor="#F6D8A9" android:textStyle="bold" android:textSize="10sp" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+ <TextView android:id="@+id/w_upcoming" android:text="Уроки появятся после добавления расписания" android:textColor="#FFF8E9" android:textSize="14sp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingTop="6dp"/>
+ <TextView android:id="@+id/w_footer" android:text="Нажми, чтобы открыть расписание и изменить его" android:textColor="#F2D6AD" android:textSize="10sp" android:layout_width="match_parent" android:layout_height="0dp" android:gravity="bottom" android:layout_weight="1"/>
+</LinearLayout>
